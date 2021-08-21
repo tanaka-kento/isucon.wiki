@@ -1,4 +1,6 @@
 # isucon@ip-192-168-0-11
+
+## CPU
 ```
 isucon@ip-192-168-0-11:~/webapp$ cat /proc/cpuinfo
 processor	: 0
@@ -56,7 +58,57 @@ address sizes	: 46 bits physical, 48 bits virtual
 power management:
 ```
 
+## メモリ
+```
+isucon@ip-192-168-0-11:~/webapp$ free -h
+              total        used        free      shared  buff/cache   available
+Mem:          3.6Gi       455Mi       118Mi       0.0Ki       3.0Gi       2.9Gi
+Swap:            0B          0B          0B
+```
+
+## サービス
+```
+isucon@ip-192-168-0-11:~/webapp$ systemctl list-units --type=service --state=running
+  UNIT                        LOAD   ACTIVE SUB     DESCRIPTION       >
+  accounts-daemon.service     loaded active running Accounts Service  >
+  acpid.service               loaded active running ACPI event daemon >
+  atd.service                 loaded active running Deferred execution>
+  cron.service                loaded active running Regular background>
+  dbus.service                loaded active running D-Bus System Messa>
+  getty@tty1.service          loaded active running Getty on tty1     >
+  irqbalance.service          loaded active running irqbalance daemon >
+  isucondition.go.service     loaded active running isucondition.go   >
+  jiaapi-mock.service         loaded active running jiaapi-mock       >
+  mariadb.service             loaded active running MariaDB 10.3.31 da>
+  multipathd.service          loaded active running Device-Mapper Mult>
+  networkd-dispatcher.service loaded active running Dispatcher daemon >
+  nginx.service               loaded active running A high performance>
+  polkit.service              loaded active running Authorization Mana>
+  rsyslog.service             loaded active running System Logging Ser>
+  serial-getty@ttyS0.service  loaded active running Serial Getty on tt>
+  ssh.service                 loaded active running OpenBSD Secure She>
+  systemd-journald.service    loaded active running Journal Service   >
+  systemd-logind.service      loaded active running Login Service     >
+  systemd-networkd.service    loaded active running Network Service   >
+  systemd-resolved.service    loaded active running Network Name Resol>
+  systemd-timesyncd.service   loaded active running Network Time Synch>
+  systemd-udevd.service       loaded active running udev Kernel Device>
+  udisks2.service             loaded active running Disk Manager      >
+  unattended-upgrades.service loaded active running Unattended Upgrade>
+  user@1100.service           loaded active running User Manager for U>
+
+LOAD   = Reflects whether the unit definition was properly loaded.
+ACTIVE = The high-level unit activation state, i.e. generalization of >
+SUB    = The low-level unit activation state, values depend on unit ty>
+
+26 loaded units listed.
+```
+
+
+
 # isucon@ip-192-168-0-12
+
+## CPU
 ```
 isucon@ip-192-168-0-12:~$ cat /proc/cpuinfo
 processor	: 0
@@ -112,6 +164,52 @@ clflush size	: 64
 cache_alignment	: 64
 address sizes	: 46 bits physical, 48 bits virtual
 power management:
+```
+## メモリ
+```
+isucon@ip-192-168-0-12:~$ free -h
+              total        used        free      shared  buff/cache   available
+Mem:          3.6Gi       232Mi       2.9Gi       0.0Ki       470Mi       3.2Gi
+Swap:            0B          0B          0B
+```
+
+## サービス
+```
+isucon@ip-192-168-0-12:~$ systemctl list-units --type=service --state=running
+  UNIT                        LOAD   ACTIVE SUB     DESCRIPTION       >
+  accounts-daemon.service     loaded active running Accounts Service  >
+  acpid.service               loaded active running ACPI event daemon >
+  atd.service                 loaded active running Deferred execution>
+  cron.service                loaded active running Regular background>
+  dbus.service                loaded active running D-Bus System Messa>
+  fwupd.service               loaded active running Firmware update da>
+  getty@tty1.service          loaded active running Getty on tty1     >
+  irqbalance.service          loaded active running irqbalance daemon >
+  isucondition.go.service     loaded active running isucondition.go   >
+  jiaapi-mock.service         loaded active running jiaapi-mock       >
+  mariadb.service             loaded active running MariaDB 10.3.31 da>
+  multipathd.service          loaded active running Device-Mapper Mult>
+  networkd-dispatcher.service loaded active running Dispatcher daemon >
+  nginx.service               loaded active running A high performance>
+  polkit.service              loaded active running Authorization Mana>
+  rsyslog.service             loaded active running System Logging Ser>
+  serial-getty@ttyS0.service  loaded active running Serial Getty on tt>
+  ssh.service                 loaded active running OpenBSD Secure She>
+  systemd-journald.service    loaded active running Journal Service   >
+  systemd-logind.service      loaded active running Login Service     >
+  systemd-networkd.service    loaded active running Network Service   >
+  systemd-resolved.service    loaded active running Network Name Resol>
+  systemd-timesyncd.service   loaded active running Network Time Synch>
+  systemd-udevd.service       loaded active running udev Kernel Device>
+  udisks2.service             loaded active running Disk Manager      >
+  unattended-upgrades.service loaded active running Unattended Upgrade>
+  user@1100.service           loaded active running User Manager for U>
+
+LOAD   = Reflects whether the unit definition was properly loaded.
+ACTIVE = The high-level unit activation state, i.e. generalization of >
+SUB    = The low-level unit activation state, values depend on unit ty>
+
+27 loaded units listed.
 ```
 
 # isucon@ip-192-168-0-13
@@ -170,4 +268,50 @@ clflush size	: 64
 cache_alignment	: 64
 address sizes	: 46 bits physical, 48 bits virtual
 power management:
+```
+
+## メモリ
+```
+isucon@ip-192-168-0-13:~$ free -h
+              total        used        free      shared  buff/cache   available
+Mem:          3.6Gi       182Mi       3.0Gi       0.0Ki       452Mi       3.2Gi
+Swap:            0B          0B          0B
+```
+
+## サービス
+```
+systemctl list-units --type=service --state=running
+  UNIT                        LOAD   ACTIVE SUB     DESCRIPTION       >
+  accounts-daemon.service     loaded active running Accounts Service  >
+  acpid.service               loaded active running ACPI event daemon >
+  atd.service                 loaded active running Deferred execution>
+  cron.service                loaded active running Regular background>
+  dbus.service                loaded active running D-Bus System Messa>
+  getty@tty1.service          loaded active running Getty on tty1     >
+  irqbalance.service          loaded active running irqbalance daemon >
+  isucondition.go.service     loaded active running isucondition.go   >
+  jiaapi-mock.service         loaded active running jiaapi-mock       >
+  mariadb.service             loaded active running MariaDB 10.3.31 da>
+  multipathd.service          loaded active running Device-Mapper Mult>
+  networkd-dispatcher.service loaded active running Dispatcher daemon >
+  nginx.service               loaded active running A high performance>
+  polkit.service              loaded active running Authorization Mana>
+  rsyslog.service             loaded active running System Logging Ser>
+  serial-getty@ttyS0.service  loaded active running Serial Getty on tt>
+  ssh.service                 loaded active running OpenBSD Secure She>
+  systemd-journald.service    loaded active running Journal Service   >
+  systemd-logind.service      loaded active running Login Service     >
+  systemd-networkd.service    loaded active running Network Service   >
+  systemd-resolved.service    loaded active running Network Name Resol>
+  systemd-timesyncd.service   loaded active running Network Time Synch>
+  systemd-udevd.service       loaded active running udev Kernel Device>
+  udisks2.service             loaded active running Disk Manager      >
+  unattended-upgrades.service loaded active running Unattended Upgrade>
+  user@1100.service           loaded active running User Manager for U>
+
+LOAD   = Reflects whether the unit definition was properly loaded.
+ACTIVE = The high-level unit activation state, i.e. generalization of >
+SUB    = The low-level unit activation state, values depend on unit ty>
+
+26 loaded units listed.
 ```
